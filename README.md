@@ -1,5 +1,11 @@
 # RaceRoom Triples without NVIDIA Surround or AMD Eyefinity
 
+**
+EDIT 03.12.2026: 
+KW Systems dropped an update today which supports triples natively, please give it a try. It should work in most cases out of the box. If not, let me know. 
+Feel free to uninstall this wrapper. 
+**
+
 I built this 64-bit Direct3D 9 wrapper to use RaceRoom’s built-in triple-screen projection across three independent monitors. I wanted to keep my five-monitor Windows desktop layout without enabling NVIDIA Surround. RaceRoom handles the triple projection and FOV. I use the DLL on its own, without a separate window-resizing tool or any other additional 3rd-party-tool. 
 
 If it saves you some trouble and you like it, you can [buy me a coffee](https://buymeacoffee.com/waddel).
