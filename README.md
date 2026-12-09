@@ -13,7 +13,7 @@ I built this 64-bit Direct3D 9 wrapper to use RaceRoom’s built-in triple-scree
 If it saves you some trouble and you like it, you can [buy me a coffee](https://buymeacoffee.com/waddel).
 
 > [!WARNING]
-> **Use at your own risk.** This is an unofficial tool with no approval from KW Studios, the developer of RaceRoom. I asked them about it and have not received an answer. I use the wrapper myself, including online, and have had no problems so far. I see it in the same category as ReShade and similar tools that are tolerated, but that is my opinion and not a promise. I give no guarantee and accept no liability for bans, lost progress or any other consequence of using it.
+> **Use at your own risk.** This is an unofficial tool with no official approval from KW Studios, the developer of RaceRoom. They are aware that it exists and I'm in close exchange with them. However, I give no guarantee and accept no liability for bans, lost progress or any other consequence of using it.
 
 ## What you need
 
